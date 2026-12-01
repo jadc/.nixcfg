@@ -41,6 +41,11 @@
         nix-cachyos-kernel = {
             url = "github:xddxdd/nix-cachyos-kernel/release";
         };
+
+        lichii = {
+            url = "file+https://github.com/zortos293/Lichii/releases/latest/download/lichii-linux-x86_64.AppImage";
+            flake = false;
+        };
     };
 
     outputs = inputs:

@@ -72,6 +72,7 @@ let
             # Apps
             dolphin-emu.enable = true;
             droidcam.enable = true;
+            lichii.enable = true;
             unity.enable = true;
         };
     };
