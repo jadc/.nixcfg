@@ -18,6 +18,24 @@ in
                 alsa.enable = true;
                 alsa.support32Bit = true;
                 pulse.enable = true;
+
+                # Keep USB microphones' headphone jacks from becoming the default output.
+                wireplumber.extraConfig."51-mic-not-default-sink" = {
+                    "monitor.alsa.rules" = [
+                        {
+                            matches = [
+                                {
+                                    "media.class" = "Audio/Sink";
+                                    "device.form-factor" = "microphone";
+                                }
+                            ];
+                            actions.update-props = {
+                                "priority.driver" = 100;
+                                "priority.session" = 100;
+                            };
+                        }
+                    ];
+                };
             };
 
             environment.systemPackages = [ pkgs.pipewire.jack ];
