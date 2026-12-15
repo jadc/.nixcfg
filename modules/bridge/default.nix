@@ -28,6 +28,7 @@ in
                         interface-name = "br0";
                         autoconnect = true;
                     };
+                    bridge.stp = false;
                     ipv4.method = "auto";
                     ipv6.method = "auto";
                 };
