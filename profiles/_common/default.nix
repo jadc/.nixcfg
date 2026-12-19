@@ -42,9 +42,9 @@
         kitty.enable = true;
         losslesscut.enable = true;
         minecraft.enable = true;
-        moonlight.enable = true;
         mpv.enable = true;
         nautilus.enable = true;
+        nightjar.enable = true;
         niri.enable = true;
         noctalia.enable = true;
         obs.enable = true;
