@@ -143,6 +143,8 @@ in
                 # Flush dirty pages in small batches instead of large bursts
                 "vm.dirty_bytes" = 256 * 1024 * 1024;            # hard limit
                 "vm.dirty_background_bytes" = 128 * 1024 * 1024; # soft limit
+                # Allow larger socket receive buffers
+                "net.core.rmem_max" = 16 * 1024 * 1024;
             };
 
             services.xserver.videoDrivers =
