@@ -119,6 +119,22 @@
         "url": "https://github.com/zortos293/Lichii/releases/latest/download/lichii-linux-x86_64.AppImage"
       }
     },
+    "lumiere": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797633453,
+        "narHash": "sha256-t/5yfGtdVYSgYdZkRV7QrKgbmNT3viuk0eTYaJsTEuE=",
+        "owner": "aduverger",
+        "repo": "lumiere",
+        "rev": "9dc288e2003107ecff85bace1cf9128920e80571",
+        "type": "github"
+      },
+      "original": {
+        "owner": "aduverger",
+        "repo": "lumiere",
+        "type": "github"
+      }
+    },
     "nix-cachyos-kernel": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -251,11 +267,11 @@
     },
     "pi": {
       "locked": {
-        "lastModified": 1797262921,
-        "narHash": "sha256-AX25f/NQwqVozk382/RaxT2offpilv9ToWmDQEdF1qE=",
+        "lastModified": 1797725818,
+        "narHash": "sha256-FchC4m+Tr2XRMZibY+1E4X67CbE3JbciZg45/rSbUXQ=",
         "owner": "jadc",
         "repo": "pi",
-        "rev": "fd849b20791a29d5e4f6db51576a5aa3bac8f804",
+        "rev": "bcfd97f7986292df95f0604bcd10295c019e9f1b",
         "type": "github"
       },
       "original": {
@@ -286,6 +302,7 @@
         "home-manager": "home-manager",
         "import-tree": "import-tree",
         "lichii": "lichii",
+        "lumiere": "lumiere",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nixpkgs": "nixpkgs_2",
         "noctalia": "noctalia",

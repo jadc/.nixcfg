@@ -29,6 +29,11 @@
             url = "github:jadc/pi";
         };
 
+        lumiere = {
+            url = "github:aduverger/lumiere";
+            flake = false;
+        };
+
         noctalia = {
             url = "github:noctalia-dev/noctalia-shell/cachix";
         };

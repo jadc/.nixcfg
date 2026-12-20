@@ -84,6 +84,7 @@
         hyperfine.enable = true;
         imagemagick.enable = true;
         lldb.enable = true;
+        lumiere.enable = true;
         poppler.enable = true;
         ripgrep.enable = true;
         rsync.enable = true;
