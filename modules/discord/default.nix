@@ -24,6 +24,7 @@ in
                         --set __GLX_VENDOR_LIBRARY_NAME mesa \
                         --set __EGL_VENDOR_LIBRARY_FILENAMES /run/opengl-driver/share/glvnd/egl_vendor.d/50_mesa.json \
                         --set VK_DRIVER_FILES /run/opengl-driver/share/vulkan/icd.d/intel_icd.x86_64.json \
+                        --set INTEL_DEBUG noccs \
                         --add-flags "--disable-features=Vulkan"
                 done
             '';
