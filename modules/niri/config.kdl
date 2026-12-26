@@ -111,6 +111,12 @@ window-rule {
     open-floating true
 }
 
+// Keep Unity Editor popups (progress bars, dialogs) from taking focus.
+window-rule {
+    match app-id="^Unity$"
+    open-focused false
+}
+
 binds {
     Mod+Return hotkey-overlay-title="Open a Terminal" { spawn-sh "exec $TERMINAL"; }
     Mod+Space hotkey-overlay-title="Open App Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }

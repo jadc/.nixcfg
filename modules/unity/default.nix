@@ -14,7 +14,11 @@ in
         self = config.cfg.${name};
     in {
         config = lib.mkIf self.enable {
-            home.packages = [ pkgs.unityhub ];
+            home.packages = [
+                (pkgs.unityhub.override {
+                    extraPkgs = pkgs: [ (pkgs.ncurses.override { unicodeSupport = false; }) ];
+                })
+            ];
             home.sessionVariables.UNITY_NO_UPDATE_CHECK = "1";
 
             cfg.save.home.dirs = [
