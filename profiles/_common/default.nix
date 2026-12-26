@@ -59,6 +59,7 @@
         steam.enable = true;
         swaybg.wallpaper = ../wallpaper.png;
         syncthing.enable = true;
+        unity.enable = true;
         virt-manager.enable = true;
         wireguard = {
             enable = true;
